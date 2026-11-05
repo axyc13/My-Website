@@ -23,9 +23,9 @@ export default function Hero() {
         </Link>
         <Link
           href="/"
-          className="text-gray-500 hover:bg-gray-500 hover:text-white text-sm rounded-lg border px-4 py-2"
+          className="text-black hover:bg-black hover:text-white text-base border px-8 py-4"
         >
-          Back Home.
+          Back Home!
         </Link>
       </div>
     </section>
