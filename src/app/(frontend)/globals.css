@@ -1,18 +1,69 @@
 @import "tailwindcss";
 
-@theme {
+:root {
   --color-white: #f9fdfe;
   --color-black: #191411;
+}
 
-  --animate-marquee: marquee 12s linear infinite;
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
 
-  @keyframes marquee {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(-50%);
-    }
+@keyframes vinyl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes music-links-expand {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 12s linear infinite;
+}
+
+.animate-vinyl-spin {
+  animation: vinyl-spin 12s linear infinite;
+}
+
+.animate-music-links-expand {
+  animation: music-links-expand 220ms ease-out both;
+}
+
+.music-vinyl-crate {
+  top: calc(100vh - 6rem - clamp(120px, 32vw, 200px) - 112px);
+  left: 1rem;
+}
+
+.music-vinyl-stack-item {
+  top: calc(100vh - 6rem - clamp(120px, 32vw, 200px) - 86px + var(--stack-offset));
+  left: 66px;
+}
+
+@media (max-width: 767px) {
+  .music-vinyl-crate {
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .music-vinyl-stack-item {
+    top: calc(42px + var(--stack-offset));
+    left: 50%;
+    transform: translateX(-50%);
   }
 }
 
