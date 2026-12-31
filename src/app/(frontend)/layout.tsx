@@ -15,7 +15,10 @@ const inter = Inter({
 });
 export const metadata = {
   description: "Andrew Chen's Portfolio ",
-  title: "Coming Soon!",
+  title: "Andrew Chen",
+  icons: {
+    icon: "/pfp.png",
+  },
 };
 
 export default async function RootLayout(props: { children: React.ReactNode }) {
